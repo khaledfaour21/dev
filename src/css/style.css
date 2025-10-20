@@ -1,0 +1,531 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Custom gradient text */
+/* .gradient-text {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+} */
+
+/* Custom hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* Loading spinner */
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Custom input validation styles */
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.input-error:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+}
+
+
+
+
+
+.gradient-text {
+  background: linear-gradient(90deg,rgba(82, 32, 3, 1) 0%, rgba(153, 109, 8, 1) 35%, rgba(255, 64, 0, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+        
+        .email-mockup {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-slide-up {
+            animation: slideInUp 0.6s ease-out;
+        }
+
+
+        .third-hero-btn {
+            background: linear-gradient(135deg, #6F00FF 0%, #2A0C6E 100%);
+            border-color: #6F00FF;
+        }
+
+        .third-hero-btn:hover {
+            background: linear-gradient(135deg, #2A0C6E 0%, #6F00FF 100%);
+            border-color: #2A0C6E;
+        }
+        
+        .hormozi-gradient-text {
+          background: linear-gradient(135deg, #6F00FF 0%, #2A0C6E 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+        }
+
+.poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+
+.input-underline:focus {
+  border-bottom-color: var(--fallback-p, oklch(var(--p)/var(--tw-border-opacity))) !important;
+}
+
+.input-underline::placeholder {
+  color: var(--fallback-bc, oklch(var(--bc)/0.4));
+}
+
+/* Form step transitions */
+.form-step {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.form-step.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Custom step styling */
+.steps .step::before {
+  transition: all 0.3s ease;
+}
+
+.steps .step-primary::before {
+  background-color: #d97757;
+  border-color: #d97757;
+}
+
+/* Theme transition */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--fallback-b2, oklch(var(--b2)/var(--tw-bg-opacity)));
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--fallback-bc, oklch(var(--bc)/0.2));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fallback-bc, oklch(var(--bc)/0.3));
+}
+
+/* Radio button hover effects */
+.form-control label:hover {
+  background-color: var(--fallback-b2, oklch(var(--b2)/var(--tw-bg-opacity)));
+}
+
+/* Custom radio styling */
+.radio:checked {
+  background-color: var(--fallback-p, oklch(var(--p)/var(--tw-bg-opacity)));
+  border-color: var(--fallback-p, oklch(var(--p)/var(--tw-border-opacity)));
+}
+
+
+
+
+
+
+
+
+
+
+/* Mobile-specific hero section styles */
+@media (max-width: 768px) {
+    /* Make the hero image container positioned absolutely */
+    .mobile-hero-image-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 50vh;
+        z-index: 1;
+        overflow: hidden;
+    }
+    
+    /* Apply glass effect and opacity to the hero image */
+    .mobile-hero-image {
+        opacity: 0.9;
+        filter: blur(1px);
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    /* Style the hero content to overlay the image */
+    .mobile-hero-content {
+        position: relative;
+        z-index: 20;
+        width: 120%;
+        background: linear-gradient(-90deg, rgba(250, 249, 245,0.9) 0%, rgba(250, 249, 245,0.8) 90%, rgba(250, 249, 245,0.1) 100%);  
+        padding: 2.5rem;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        bottom: -200px;
+    }
+    
+    /* Make the "Book Demo" button visible on mobile */
+    .mobile-visible-btn {
+        display: inline-flex !important;
+    }
+
+
+    .how-it-works-mobile-container {
+        margin-top: 150px;
+    }
+
+      
+}
+
+
+
+
+.content-container-lead-segmintaion {
+    position: relative;
+    z-index: 20;
+    width: 44%;
+    background: linear-gradient(180deg, rgba(250, 249, 245,0.9) 0%, rgba(250, 249, 245,0.8) 90%, rgba(250, 249, 245,0.3) 100%);  
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    bottom: -70px;
+
+}  
+
+@media (max-width: 768px) {
+  .image-stack-container-lead-segmintaion {
+        bottom: 150px;
+        opacity: 70%;
+    }
+
+    .header-container-lead-segmintaion {
+        margin-bottom: 180px;
+    } 
+    .content-container-lead-segmintaion {
+        bottom: 30px;
+        width: 100% !important;
+  }
+}
+
+
+.content-container-dynamic-msg {
+    position: relative;
+    z-index: 20;
+    width: 44%;
+    background: linear-gradient(90deg, rgba(250, 249, 245,0.9) 0%, rgba(250, 249, 245,0.8) 90%, rgba(250, 249, 245,0.3) 100%);  
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    bottom: 120px;
+
+}        
+@media (max-width: 768px) { /* Adjust breakpoint as needed, e.g., 640px for smaller mobiles */
+    .content-container-dynamic-msg {
+        margin-left: 0px;
+        margin-right: 0px;
+        width: 100%;
+        bottom: 150px;
+        padding: 1.5rem;
+    }
+}
+
+
+
+
+.carousel-container {
+    height: 60vh;
+    width: 90%;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.carousel-slide {
+    transition: transform 0.8s cubic-bezier(0.33, 1, 0.68, 1);
+}
+.carousel-image {
+    height: 60vh;
+    width: auto;
+    object-fit: contain;
+    object-position: right center;
+}
+
+@media (max-width: 1024px) {
+    .content-overlay {
+        background: rgba(255, 255, 255, 0.95);
+    }
+    .carousel-image {
+        object-position: center center;
+    }
+}
+
+
+
+
+.section-container {
+    position: relative;
+    overflow: hidden;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.nav-arrows {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.dot-indicators {
+    position: absolute;
+    bottom: -33px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 8px 16px;
+    border-radius: 30px;
+    backdrop-filter: blur(4px);
+}
+
+
+
+.content-container {
+    position: relative;
+    z-index: 20;
+    width: 44%;
+    background: linear-gradient(90deg, rgba(250, 249, 245,0.9) 0%, rgba(250, 249, 245,0.8) 90%, rgba(250, 249, 245,0.3) 100%);  
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    bottom: -200px;
+
+}        
+
+
+
+
+
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+    .section-container {
+        min-height: auto;
+        padding-bottom: 4rem;
+    }
+    
+    .carousel-container {
+        position: relative;
+        height: 20vh;
+        width: 100%;
+        margin-top: 2rem;
+    }
+    
+    .carousel-image {
+        height: 20vh;
+        width: auto;
+        max-width: 95%;
+        object-fit: contain;
+        object-position: center center;
+    }
+    
+    .nav-arrows {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 30;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .dot-indicators {
+        position: absolute;
+        bottom: -25px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 8px;
+        z-index: 30;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 6px 12px;
+        border-radius: 20px;
+        backdrop-filter: blur(4px);
+    }
+    
+    .content-container {
+        position: relative;
+        bottom: -50px;
+        margin-bottom: 2rem;
+        width: 100% !important;
+        padding: 1.5rem;
+        z-index: 10;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 769px) {
+    
+    
+    .content-container {
+        bottom: -200px;
+        width: 44% !important;
+    }
+}
+
+
+/* Vertical gradient content container */
+.content-container-vertical {
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    background: linear-gradient(180deg, rgba(250, 249, 245, 0.1) 0%, rgba(250, 249, 245, 0.1) 90%, rgba(250, 249, 245, 0.1) 100%); 
+}
+
+/* Adjust positioning for the images and content */
+@media (max-width: 1024px) {
+    .content-container-vertical {
+        margin-top: 40vh;
+    }
+    
+    .bg-base-200 .absolute.inset-0.z-0 img {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-imgs-email-analaticss {
+        bottom: 550px;
+        opacity: 70%;
+    }
+    .content-container-vertical-issue-email-analatics {
+        margin-top: 16vh;
+    }
+}
+
+
+
+
+
+
+.success-gradient {
+  background: linear-gradient(135deg, #10b981 0%, #059669 25%, #047857 50%, #065f46 75%, #064e3b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+}
+
+
+.info-gradient {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 25%, #1d4ed8 50%, #1e40af 75%, #1e3a8a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.gray-gradient {
+  background: linear-gradient(135deg, #9ca3af 0%, #6b7280 25%, #4b5563 50%, #374151 75%, #1f2937 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 500;
+}
+
+.disappear-gradient {
+    background: linear-gradient(90deg, #6b7280 0%, #9ca3af 20%, #d1d5db 40%, #e5e7eb 60%, #f3f4f6 80%, #d1d5db 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.achievement-gradient {
+  background: linear-gradient(90deg, #f59e0b 0%, #eab308 20%, #84cc16 40%, #22c55e 60%, #10b981 80%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+.color-filter {
+    filter: sepia(100%) saturate(300%) brightness(90%) hue-rotate(330deg);
+}
+
+.color-filter-orange {
+    filter: sepia(50%) saturate(1000%) hue-rotate(330deg);
+}
+
+.color-filter-blue-to-orange {
+    filter: hue-rotate(180deg) sepia(100%) saturate(300%) hue-rotate(180deg);
+}
