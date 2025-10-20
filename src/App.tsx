@@ -1,6 +1,6 @@
 import React from "react";
 import { Routes, Route, Navigate, useLocation } from "react-router-dom";
-import Navbar from "./components/Navbar";
+// import Navbar from "./components/Navbar";
 import HomeEn from "./pages/HomeEn";
 import HomeAr from "./pages/HomeAr";
 import WhatsappAr from "./pages/WhatsappAr";
@@ -16,7 +16,7 @@ export default function App() {
   const lang = location.pathname.includes("/en/") ? "en" : "ar";
   return (
     <>
-    <Navbar lang={lang} />
+    {/*<Navbar lang={lang} />*/}
     <Routes>
       {/* Landing Pages */}
       <Route path="/email/" element={<HomeAr />} />
