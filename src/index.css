@@ -1,33 +1,59 @@
 @import "tailwindcss";
 @plugin "daisyui";
 @plugin "daisyui/theme" {
-  name: "light";
+  name: "light"; /* Give your theme a unique name */
   default: false;
   prefersdark: false;
-  color-scheme: "dark";
-  --color-base-100: #211e1e;
-  --color-base-200: #3a3232;
-  --color-base-300: #504646;
-  --color-base-content: oklch(96% 0.001 286.375);
+  color-scheme: "light"; /* Changed to 'light' based on your colors */
+
+  /* BASE COLORS */
+  --color-base-100: #faf9f5;
+  --color-base-200: #f0eee6;
+  --color-base-300: #e8e6dc;
+  --color-base-content: #141413;
+
+  /* PRIMARY */
   --color-primary: #d97757;
-  --color-primary-content: oklch(98% 0.018 155.826);
-  --color-secondary: #c44632;
-  --color-secondary-content: oklch(97% 0.021 166.113);
-  --color-accent: #a3362b;
-  --color-accent-content: oklch(97% 0.021 166.113);
-  --color-neutral: oklch(37% 0.013 285.805);
-  --color-neutral-content: oklch(98% 0 0);
-  --color-info: #0076f5;
-  --color-info-content: oklch(97% 0.013 236.62);
-  --color-success: #16a34a;
-  --color-success-content: oklch(98% 0.018 155.826);
-  --color-warning: oklch(66% 0.179 58.318);
-  --color-warning-content: oklch(98% 0.022 95.277);
-  --color-error: oklch(59% 0.249 0.584);
-  --color-error-content: oklch(97% 0.014 343.198);
+  --color-primary-focus: #cc785c;
+  --color-primary-content: #faf9f5;
+
+  /* SECONDARY */
+  --color-secondary: #7ebf8e;
+  --color-secondary-focus: #5e5d59;
+  --color-secondary-content: #faf9f5;
+
+  /* ACCENT */
+  --color-accent: #8989de;
+  --color-accent-focus: #5e5d59;
+  --color-accent-content: #faf9f5;
+
+  /* NEUTRAL */
+  --color-neutral: #3d3d3a;
+  --color-neutral-focus: #141413;
+  --color-neutral-content: #f0eee6;
+
+  /* STATUS COLORS */
+  --color-info: #61aaf2;
+  --color-success: #7ebf8e;
+  --color-warning: #d4a27f;
+  --color-error: #bf4d43;
+  
+  /* CUSTOM COLORS */
+  --color-book-cloth: #cc785c;
+  --color-kraft: #d4a27f;
+  --color-manilla: #ebdbbc;
+  
+  /* RADII - Using your provided values and standard DaisyUI variable names */
+  --rounded-box: 0.5rem;
+  --rounded-btn: 0.25rem;
+  --rounded-badge: 1rem;
+  
+  /* RADII - Kept from the original template if you need them */
   --radius-selector: 0.5rem;
   --radius-field: 0.5rem;
   --radius-box: 2rem;
+  
+  /* SIZES/OTHERS - Kept from the original template */
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1.5px;
