@@ -1,0 +1,42 @@
+name: Sync branches with master
+
+on:
+  push:
+    branches:
+      - master  # Trigger only when master is updated
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # needed for merging history
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Merge master into branch
+        run: |
+          set -e
+          for branch in mstr/conf mstr/dev conf dev; do
+            echo "Syncing master -> $branch"
+            git fetch origin $branch
+            git checkout $branch
+            if ! git merge origin/master --no-edit; then
+              echo "Conflict detected in $branch"
+              exit 1
+            fi
+            git push origin $branch
+          done
+
+      - name: Notify on failure
+        if: failure()
+        run: |
+          echo "⚠️ Merge conflict detected in one or more branches!"
+          # You can add Slack or email integration here
+
